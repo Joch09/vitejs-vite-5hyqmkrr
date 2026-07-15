@@ -1,0 +1,100 @@
+[
+  {
+    "droga": "Todas",
+    "titulo": "SISVEA",
+    "descripcion": "El Sistema de Vigilancia Epidemiológica de las Adicciones integra información sobre el consumo de sustancias y sus daños a la salud asociados. Se alimenta de cuatro fuentes: Centros de Rehabilitación No Gubernamentales, Centros de Tratamiento para Adolescentes, Servicio Médico Forense y Servicios Médicos de Urgencias.",
+    "color": "#69B3B0",
+    "icono": "generico"
+  },
+  {
+    "droga": "Alcohol",
+    "titulo": "Alcohol",
+    "descripcion": "El alcohol contiene etanol, una sustancia psicoactiva, tóxica y capaz de producir dependencia. Afecta el juicio, la coordinación y el comportamiento; su consumo se relaciona con lesiones, violencia, enfermedades hepáticas, cardiovasculares, trastornos mentales y diversos tipos de cáncer.",
+    "color": "#4B9B98",
+    "icono": "alcohol"
+  },
+  {
+    "droga": "Alucinógenos y Disociativas",
+    "titulo": "Alucinógenos y disociativos",
+    "descripcion": "Son sustancias que pueden modificar intensamente la percepción, el pensamiento, las emociones y la sensación de conexión con el entorno o con el propio cuerpo. Sus efectos varían según la sustancia, la dosis y el contexto, y pueden incluir ansiedad, confusión o conductas de riesgo.",
+    "color": "#7C6BB0",
+    "icono": "alucinogeno"
+  },
+  {
+    "droga": "Anfetaminas",
+    "titulo": "Anfetaminas",
+    "descripcion": "Las anfetaminas son estimulantes del sistema nervioso central que aumentan temporalmente la alerta, la energía y la actividad. Su uso no médico o en dosis elevadas puede causar dependencia, insomnio, ansiedad, alteraciones cardiovasculares y episodios psicóticos.",
+    "color": "#E94F5B",
+    "icono": "estimulante"
+  },
+  {
+    "droga": "Cannabis",
+    "titulo": "Cannabis",
+    "descripcion": "El cannabis contiene cannabinoides como el THC, que pueden alterar el estado de ánimo, la memoria, la atención, la coordinación y la percepción. Su uso puede afectar la conducción y, especialmente con productos de alta potencia o consumo frecuente, favorecer problemas de salud mental y dependencia.",
+    "color": "#4B9B5E",
+    "icono": "hoja"
+  },
+  {
+    "droga": "Cocaína",
+    "titulo": "Cocaína",
+    "descripcion": "Es una droga estimulante con alto potencial adictivo que produce euforia y mayor estado de alerta durante periodos breves. Puede aumentar la presión arterial, la frecuencia cardiaca y provocar complicaciones cardiovasculares como arritmias, infartos y accidentes cerebrovasculares.",
+    "color": "#9F7AEA",
+    "icono": "cristal"
+  },
+  {
+    "droga": "Combinaciones Drogas",
+    "titulo": "Combinaciones de drogas",
+    "descripcion": "Se refiere al consumo de dos o más sustancias al mismo tiempo o en periodos muy próximos. Sus efectos pueden potenciarse, contrarrestarse o volverse impredecibles; combinar depresores, estimulantes, alcohol u opioides incrementa el riesgo de intoxicación grave y sobredosis.",
+    "color": "#BC955C",
+    "icono": "generico"
+  },
+  {
+    "droga": "Depresores SNC",
+    "titulo": "Depresores del SNC",
+    "descripcion": "Son sustancias que disminuyen la actividad del sistema nervioso central y pueden producir relajación, somnolencia y menor coordinación. Incluyen medicamentos como benzodiacepinas y barbitúricos; en dosis altas o combinados con alcohol u opioides pueden reducir peligrosamente la respiración.",
+    "color": "#64748B",
+    "icono": "medicamento"
+  },
+  {
+    "droga": "ETA",
+    "titulo": "ETA — Estimulantes de tipo anfetamínico",
+    "descripcion": "Esta categoría agrupa estimulantes sintéticos como anfetamina y metanfetamina y, según la clasificación utilizada, sustancias tipo éxtasis. Aumentan la actividad, la energía y la alerta, pero pueden ocasionar hipertermia, alteraciones cardiovasculares, ansiedad, psicosis y dependencia.",
+    "color": "#E94F5B",
+    "icono": "estimulante"
+  },
+  {
+    "droga": "Inhalables",
+    "titulo": "Inhalables",
+    "descripcion": "Productos cuyos vapores químicos se inhalan para producir efectos psicoactivos. Incluyen solventes, aerosoles, gases y nitritos. Pueden causar mareo, desorientación, pérdida de coordinación, daño cerebral y orgánico, asfixia, alteraciones cardiacas o muerte súbita.",
+    "color": "#69B3B0",
+    "icono": "inhalable"
+  },
+  {
+    "droga": "MPR",
+    "titulo": "MPR — Medicamentos de prescripción",
+    "descripcion": "Son medicamentos indicados para tratar enfermedades, pero utilizados sin prescripción, en dosis distintas o con fines no médicos. Los más utilizados suelen ser opioides, depresores del sistema nervioso central y estimulantes.",
+    "color": "#8B5CF6",
+    "icono": "medicamento"
+  },
+  {
+    "droga": "NSP",
+    "titulo": "NSP — Nuevas sustancias psicoactivas",
+    "descripcion": "Sustancias no controladas inicialmente por las convenciones internacionales, pero que pueden representar una amenaza para la salud pública. Su composición, potencia y efectos suelen ser variables o desconocidos, lo que dificulta anticipar intoxicaciones, interacciones y consecuencias clínicas.",
+    "color": "#0F766E",
+    "icono": "generico"
+  },
+  {
+    "droga": "Opioides",
+    "titulo": "Opioides",
+    "descripcion": "Los opioides incluyen medicamentos para el dolor y sustancias como heroína y fentanilo. Pueden producir analgesia, relajación y euforia, pero también somnolencia y disminución de la respiración. Su uso no médico implica un alto riesgo de dependencia, sobredosis y muerte.",
+    "color": "#691C32",
+    "icono": "opioide"
+  },
+  {
+    "droga": "Tabaco",
+    "titulo": "Tabaco",
+    "descripcion": "El tabaco contiene nicotina, una sustancia altamente adictiva. Su consumo daña casi todos los órganos y aumenta el riesgo de cáncer, enfermedad cardiovascular, accidente cerebrovascular y enfermedades respiratorias. Todas las formas de consumo de tabaco son perjudiciales.",
+    "color": "#6B7280",
+    "icono": "tabaco"
+  }
+]
